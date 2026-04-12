@@ -23,7 +23,7 @@ ul {
 
 <span class='anchor' id='about-me'></span>
 
-I'm Jian Xiao (<font face=STKaiti>肖健</font>), a first-year Ph.D. student at School of Cyber Science and Technology, proudly supervised by Professor [Unknown](https://www.unknown.html). I obtained my Bachelor degree from Jiangsu University in 2021.
+I'm Jian Xiao (<font face=STKaiti>肖健</font>), a first-year Ph.D. student at School of Cyber Science and Technology. I obtained my Bachelor degree from Jiangsu University in 2021.
 
 My research focuses on the trustworthiness of AI, specifically on mechanism interpretability, adversarial robustness, and generative model safety. If you are interested in collaborating (or just chatting) with me, feel free to email me.
 
